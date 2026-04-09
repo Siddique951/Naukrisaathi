@@ -16,7 +16,15 @@ export function Navbar() {
           </Link>
           <span className="text-xs text-slate-500">{text.navbar.subtitle}</span>
         </div>
-        <LanguageToggle />
+        <div className="flex items-center gap-2">
+          <Link
+            href="/cv-optimizer"
+            className="rounded-full px-3 py-2 text-sm font-medium text-slate-700 transition hover:bg-slate-100 hover:text-slate-900"
+          >
+            {text.navbar.cvOptimizerLink}
+          </Link>
+          <LanguageToggle />
+        </div>
       </nav>
     </header>
   );
